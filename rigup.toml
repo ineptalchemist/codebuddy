@@ -1,0 +1,23 @@
+# codebuddy's rig. The sandbox containment comes from buddybox; the coding
+# workflow is this repo's own riglet.
+[rigs.codebuddy-rig.riglets]
+buddybox = [
+  "sandbox",
+  "opencode",
+]
+rigup = [
+  "code-search",
+  "coreutils",
+  "git-setup",
+  "lsp-servers",
+]
+self = [
+  "codebuddy",
+]
+
+[rigs.codebuddy-rig.config.coreutils]
+commands = "all"
+
+[rigs.codebuddy-rig.config.agent.identity]
+name = "codebuddy"
+email = "codebuddy@sunflake.invalid"
