@@ -13,6 +13,7 @@ rigup = [
 ]
 self = [
   "codebuddy",
+  "rust",
 ]
 
 [rigs.codebuddy-rig.config.coreutils]
