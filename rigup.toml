@@ -13,6 +13,7 @@ rigup = [
 ]
 self = [
   "codebuddy",
+  "bonsai-mcp",
   "rust",
 ]
 
